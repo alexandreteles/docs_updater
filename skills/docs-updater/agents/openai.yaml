@@ -1,0 +1,3 @@
+interface:
+  display_name: "Docs Updater"
+  short_description: "Update project documentation when code changes"
